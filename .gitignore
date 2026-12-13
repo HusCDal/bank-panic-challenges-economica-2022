@@ -1,0 +1,29 @@
+# Legacy archive and local golden benchmarks
+_legacy/
+
+# Generated intermediate caches and replication deliverables
+build/*
+!build/.gitkeep
+output/tables/*
+!output/tables/.gitkeep
+output/figures/*
+!output/figures/.gitkeep
+
+# MATLAB backup and scratch files
+*.asv
+*.m~
+*.autosave
+*.mat
+*.fig
+*.eps
+*.pdf
+
+# OS and IDE clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.lyx~

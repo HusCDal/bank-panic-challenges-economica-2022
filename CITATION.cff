@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this replication code, please cite the published paper below."
+title: "Replication Package: Modelling the Great Recession as a Bank Panic: Challenges"
+type: software
+authors:
+  - family-names: Christiano
+    given-names: Lawrence J.
+    affiliation: Northwestern University
+  - family-names: Dalgic
+    given-names: Husnu
+    affiliation: University of Mannheim
+  - family-names: Li
+    given-names: Xiaoming
+    affiliation: University of International Business and Economics
+repository-code: "https://github.com/HusCDal/bank-panic-challenges-economica-2022"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Modelling the Great Recession as a Bank Panic: Challenges"
+  authors:
+    - family-names: Christiano
+      given-names: Lawrence J.
+      affiliation: Northwestern University
+    - family-names: Dalgic
+      given-names: Husnu
+      affiliation: University of Mannheim
+    - family-names: Li
+      given-names: Xiaoming
+      affiliation: University of International Business and Economics
+  journal: "Economica"
+  volume: 89
+  issue: "S1"
+  start: "S200"
+  end: "S238"
+  year: 2022
+  month: 6
+  doi: "10.1111/ecca.12426"
